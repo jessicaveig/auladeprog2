@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/jessi/CLionProjects/lab_1/cmake-build-debug",
+  "command": "C:\\Users\\jessi\\AppData\\Local\\Programs\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -g -fdiagnostics-color=always -o CMakeFiles\\lab_1.dir\\main.c.obj -c C:\\Users\\jessi\\CLionProjects\\lab_1\\main.c",
+  "file": "C:/Users/jessi/CLionProjects/lab_1/main.c",
+  "output": "C:/Users/jessi/CLionProjects/lab_1/cmake-build-debug/CMakeFiles/lab_1.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/jessi/CLionProjects/lab_1/cmake-build-debug",
+  "command": "C:\\Users\\jessi\\AppData\\Local\\Programs\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -g -fdiagnostics-color=always -o CMakeFiles\\lab_1.dir\\scr\\exercicios.c.obj -c C:\\Users\\jessi\\CLionProjects\\lab_1\\scr\\exercicios.c",
+  "file": "C:/Users/jessi/CLionProjects/lab_1/scr/exercicios.c",
+  "output": "C:/Users/jessi/CLionProjects/lab_1/cmake-build-debug/CMakeFiles/lab_1.dir/scr/exercicios.c.obj"
+}
+]
